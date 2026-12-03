@@ -29,6 +29,15 @@ Looking for a **backend or full stack internship** (remote).
 
 ---
 
+## GitHub stats
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats-eight-bice-18.vercel.app/api?username=Pettrius&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats-eight-bice-18.vercel.app/api/top-langs/?username=Pettrius&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
 ## Projects
 
 | Project | What it is | Stack |
